@@ -3,8 +3,13 @@
 </div>
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/tagline-dark.svg" />
+    <img src="docs/tagline-light.svg" alt="浏览器里的一片雪地。伸出手，用指尖拨开薄雪，给惦记的人留几个字。" />
+  </picture>
+</div>
 
-**浏览器里的一片雪地。伸出手，用指尖拨开薄雪，给惦记的人留几个字。**
+<div align="center">
 
 手势 · 鼠标 · 触屏　｜　三个场景　｜　本机运行，可离线
 
@@ -121,7 +126,7 @@ assets/     场景底图、雪粒与水泥材质、声音、识别模型
 离线版/     单文件离线版
 tests/      单元测试与浏览器回归
 验证/       实测截图与原始记录
-docs/       README 用的横幅、截图与演示
+docs/       README 用的横幅、动效文字、截图与演示
 ```
 
 ```bash
@@ -170,3 +175,26 @@ npm run build:offline  # 重新生成 离线版/初雪.html
 - `assets/sound/` 里另有四个早期录音，运行时和离线版都不加载；其中 `fall.mp3` 为 CC BY 4.0，署名与链接见 [assets/来源.txt](assets/来源.txt)
 
 本项目以 **AGPL-3.0** 发布，详见 [LICENSE](LICENSE)。自己使用不受限制；修改后重新分发，或把修改后的版本做成网络服务让别人使用时，都需要同样以 AGPL-3.0 公开源码。
+
+---
+
+## 如果它让你想起了某个人
+
+<div align="center">
+
+一颗星就够了，它会让更多想在雪地上写字的人找到这里。
+
+[![给初雪一颗星](docs/star.svg)](https://github.com/Marways7/first-snow/stargazers)
+
+![访客计数](https://count.getloli.com/@marways7-first-snow?theme=moebooru&padding=6&darkmode=auto)
+
+<a href="https://star-history.com/#Marways7/first-snow&amp;Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Marways7/first-snow&amp;type=Date&amp;theme=dark" />
+    <img src="https://api.star-history.com/svg?repos=Marways7/first-snow&amp;type=Date" alt="星标增长趋势" />
+  </picture>
+</a>
+
+<sub>访客计数来自 Moe Counter，星标趋势图来自 Star History，都是第三方服务，加载时会向它们发出请求；应用本身不联网。</sub>
+
+</div>

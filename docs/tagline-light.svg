@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="44" viewBox="0 0 260 44" role="img" aria-label="浏览器里的一片雪地。伸出手，用指尖拨开薄雪，给惦记的人留几个字。">
+<title>浏览器里的一片雪地。伸出手，用指尖拨开薄雪，给惦记的人留几个字。</title>
+<defs>
+<clipPath id="a"><rect x="36" y="0" width="180" height="44"><animate attributeName="width" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.0208333;0.1375;0.2708333;0.3125;0.3333333;1" values="0;0;180;180;0;0;0"/></rect></clipPath>
+<clipPath id="b"><rect x="16" y="0" width="0" height="44"><animate attributeName="width" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.3333333;0.3541667;0.4708333;0.6041667;0.6458333;0.6666667;1" values="0;0;0;220;220;0;0;0"/></rect></clipPath>
+<clipPath id="c"><rect x="36" y="0" width="0" height="44"><animate attributeName="width" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.6666667;0.6875;0.8041667;0.9375;0.9791667;1" values="0;0;0;180;180;0;0"/></rect></clipPath>
+</defs>
+<g font-family="'Microsoft YaHei UI','Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="20" font-weight="700" fill="#26323a">
+<g clip-path="url(#a)"><text x="36" y="29" textLength="180" lengthAdjust="spacing">浏览器里的一片雪地</text></g>
+<g clip-path="url(#b)"><text x="16" y="29" textLength="220" lengthAdjust="spacing">伸出手，用指尖拨开薄雪</text></g>
+<g clip-path="url(#c)"><text x="36" y="29" textLength="180" lengthAdjust="spacing">给惦记的人留几个字</text></g>
+</g>
+<rect x="220" y="13" width="3" height="21" rx="1.5" fill="#26323a">
+<animate attributeName="x" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.0208333;0.1375;0.2708333;0.3125;0.3333333;0.3541667;0.4708333;0.6041667;0.6458333;0.6666667;0.6875;0.8041667;0.9375;0.9791667;1" values="36;36;220;220;36;36;16;240;240;16;16;36;220;220;36;36"/>
+<animate attributeName="opacity" dur="1s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5" values="1;0"/>
+</rect>
+</svg>
