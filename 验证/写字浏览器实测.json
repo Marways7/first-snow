@@ -1,0 +1,129 @@
+{
+  "poses": {
+    "cases": 24,
+    "handDetected": 24,
+    "stationaryP95Pixels": 1.22,
+    "pinch": 24,
+    "wrongOtherFinger": 0,
+    "wrongOpen": 0,
+    "missed": []
+  },
+  "timing": {
+    "displayPointer": {
+      "samples": 856,
+      "medianMs": 16.7,
+      "p95Ms": 16.9
+    },
+    "displayCamera": {
+      "samples": 1976,
+      "medianMs": 16.7,
+      "p95Ms": 16.9
+    },
+    "replayFrameAge": {
+      "samples": 398,
+      "medianMs": 30,
+      "p95Ms": 42
+    },
+    "replayInference": {
+      "samples": 398,
+      "medianMs": 27.3,
+      "p95Ms": 38.6
+    },
+    "replayRead": {
+      "samples": 398,
+      "medianMs": 0.3,
+      "p95Ms": 0.9
+    }
+  },
+  "detail": {
+    "zoom": 2.2,
+    "localContrast": 11.372952497952499,
+    "retina": {
+      "width": 2560,
+      "height": 1440,
+      "identical": true,
+      "redrawMs": 0,
+      "readbackMs": 30,
+      "accelerated": true
+    },
+    "contextLoss": {
+      "difference": 0.75634765625,
+      "inkUnchanged": true
+    },
+    "partialCloseup": {
+      "changed": true,
+      "identical": true
+    }
+  },
+  "viewport": [
+    1280,
+    720
+  ],
+  "partialMatchesFull": true,
+  "actualPointerCharacters": "见字如面",
+  "hoverWithoutMark": 20,
+  "rightButtonWithoutMark": true,
+  "thinRevision": 531,
+  "zoomByWheel": 1.4371176624183475,
+  "zoomSliderMinimum": 0.72,
+  "minimumWidthMM": 3,
+  "touchStroke": true,
+  "sound": {
+    "peak": 0.02403179183602333,
+    "afterRelease": 0,
+    "rate": 1,
+    "loops": true,
+    "seconds": 7,
+    "tapAndHold": 0,
+    "stillWhilePressed": 0
+  },
+  "replay": {
+    "groups": {
+      "40": {
+        "frames": 94,
+        "tracked": 94,
+        "twoHands": 0,
+        "down": 0,
+        "changed": 0
+      },
+      "90": {
+        "frames": 93,
+        "tracked": 93,
+        "twoHands": 0,
+        "down": 93,
+        "changed": 89
+      },
+      "140": {
+        "frames": 24,
+        "tracked": 0,
+        "twoHands": 0,
+        "down": 0,
+        "changed": 0
+      },
+      "190": {
+        "frames": 39,
+        "tracked": 39,
+        "twoHands": 0,
+        "down": 0,
+        "changed": 0
+      },
+      "230": {
+        "frames": 39,
+        "tracked": 39,
+        "twoHands": 39,
+        "down": 0,
+        "changed": 0
+      }
+    },
+    "frames": 345,
+    "delegate": "GPU",
+    "fit": {
+      "threshold": 0.28344325717106844,
+      "noUnintendedStroke": true
+    },
+    "videoElementWrites": true
+  },
+  "cameraDeniedFallback": true,
+  "external": [],
+  "errors": []
+}

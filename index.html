@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#dedfe0" />
+    <title>初雪 · 雪地写字</title>
+    <link rel="icon" href="data:," />
+    <link rel="preload" as="image" href="/assets/courtyard.webp" />
+    <link rel="stylesheet" href="/app/style.css" />
+  </head>
+  <body>
+    <main id="world" aria-label="初雪互动雪地">
+      <canvas id="snow" aria-label="可书写的雪地"></canvas>
+      <canvas id="surface" aria-hidden="true" hidden></canvas>
+      <canvas id="falling" aria-hidden="true" hidden></canvas>
+      <canvas id="motion" aria-hidden="true"></canvas>
+      <header>
+        <div class="signature"><span class="crystal" aria-hidden="true"></span>初雪</div>
+        <nav aria-label="体验设置">
+          <button class="icon" id="sound" title="关闭声音" aria-label="关闭声音" aria-pressed="true">
+            <i data-icon="volume"></i></button
+          ><button class="icon" id="full" title="全屏" aria-label="全屏"><i data-icon="full"></i></button
+          ><button class="icon" id="help" title="写字说明" aria-label="写字说明">
+            <i data-icon="info"></i>
+          </button>
+        </nav>
+      </header>
+      <section id="intro">
+        <h1>写在<br />初雪里<span>。</span></h1>
+        <p>用指尖拨开薄雪，给惦记的人留几个字。</p>
+        <div class="actions">
+          <button class="primary" id="camera"><i data-icon="camera"></i>用手写字</button
+          ><button id="pointer">鼠标或触屏<i data-icon="arrow"></i></button>
+        </div>
+        <small id="permission">摄像头经你允许后开启，画面仅在本机处理。</small>
+      </section>
+      <div id="guidance" role="status" hidden></div>
+      <footer>
+        <div id="conditions"><span class="weather" aria-hidden="true"></span>庭院薄雪</div>
+        <div id="controls" hidden>
+          <div class="scenes" role="group" aria-label="选择雪地">
+            <button id="thin" aria-pressed="true">庭院薄雪</button
+            ><button id="deep" aria-pressed="false">林间积雪</button>
+            <button id="glass" aria-pressed="false">雪覆车窗</button>
+          </div>
+          <label class="adjust" for="zoom"
+            ><span>远近</span
+            ><input id="zoom" type="range" min="72" max="220" value="90" step="1" /><output
+              id="zoomRead"
+              for="zoom"
+              >90%</output
+            ></label
+          >
+          <label class="adjust" for="width"
+            ><span>笔宽</span
+            ><input id="width" type="range" min="3" max="12" value="6" step="1" /><output
+              id="widthRead"
+              for="width"
+              >6 毫米</output
+            ></label
+          >
+          <button id="fresh" title="让新雪覆盖当前场景的字迹">下一场新雪</button>
+          <button id="weather" aria-pressed="false">开始下雪</button><button id="inputSwitch">换用摄像头</button
+          ><button id="leave">离开</button>
+        </div>
+        <a
+          id="source"
+          href="https://github.com/Marways7/first-snow"
+          target="_blank"
+          rel="noopener"
+          >GitHub · first-snow</a
+        >
+      </footer>
+      <dialog id="details">
+        <form method="dialog"><button class="close" aria-label="关闭">×</button></form>
+        <h2>在雪上写字</h2>
+        <p>
+          让镜头看见整只手。其余四指自然收回，只伸出食指，指尖移过的地方就会留下笔画。弯回食指或张开手掌即可提笔换行。
+        </p>
+        <p>
+          鼠标按住左键或用一根手指拖动就能写。调低「远近」可以看到更大的地面；鼠标滚轮也能以指针为中心拉近、拉远。「笔宽」控制指尖拨开积雪的宽度。
+        </p>
+        <p>庭院薄雪一划就能见到水泥。林间积雪较厚，写过的地方仍是雪。车窗上能从擦开的玻璃里看见车内。点「开始下雪」，可以边下边写，再点一次就停。点「下一场新雪」会盖住当前场景的字，雪停就可以重新写。切换场景会保留各自的字迹。</p>
+        <a href="/assets/来源.txt" target="_blank" rel="noopener">查看素材来源</a>
+      </dialog>
+      <video id="video" playsinline muted hidden></video>
+    </main>
+    <script type="module" src="/app/main.js"></script>
+  </body>
+</html>

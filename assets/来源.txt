@@ -1,0 +1,44 @@
+《初雪》雪地写字版 · 本地素材
+
+冬日庭院、林地与挡风玻璃
+庭院与林地底图使用 ImageGen 生成。庭院画面取砖阶和海棠枝旁的空地，林间画面取桦树和云杉脚下的积雪。车窗由同一机位的两幅生成图组成，先生成可见车内的玻璃底图，再依据该图生成覆雪版本，保留相同的车框、雨刷和倒影。写下的每笔、两侧的雪脊和玻璃显露的范围，在本机根据积雪的厚度计算。
+薄雪写字的笔画和地面明暗参照界面新闻刊载的雪地代写实拍。作品没有转载报道照片。
+https://www.jiemian.com/article/3705045.html
+
+雪粒与近景光照
+Poly Haven，Snow 02，CC0。采用 4K 法线扫描，从中提取局部朝向和照明变化，裁切并平滑衔接边缘，存为 snow-grain.webp。细、粗两层纹理固定在雪地坐标上。视距改变时重新采样。叠加尺度和照明为作品的美术选择。
+https://polyhaven.com/a/snow_02
+https://polyhaven.com/license
+
+水泥地面
+Poly Haven，Concrete Floor 02，采用 4K 实拍颜色图的 2048 像素局部，保留细砂与色差，转为 cement-detail.webp，按残雪厚度显露，显示时降低饱和度及亮度。CC0。
+https://polyhaven.com/a/concrete_floor_02
+https://polyhaven.com/license
+
+划雪声音
+bajko，sfx_snow_crush-01.wav，CC0。使用原声宽频段的平均能量分布塑造连续随机摩擦纹理，本地文件为 sound/writing.wav。写字时保持固定播放速率，以笔速、扫动雪量、位置控制响度、音色和声像。
+https://freesound.org/people/bajko/sounds/378049/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+手部追踪
+Google MediaPipe Tasks Vision 0.10.32，Apache License 2.0，随附 vision/LICENSE.txt；Google Hand Landmarker float16 v1 来自官方分发。模型与运行库均随作品保存在本地。
+https://www.npmjs.com/package/@mediapipe/tasks-vision/v/0.10.32
+https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker
+https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+
+验证素材
+摄像头回放采用 Turkey Ankara Ayrancı Anadolu High School 学生制作的 Sign Language Digits Dataset 公开示例 example_1.JPG、example_5.JPG、example_9.JPG。测试在本机移动和排列照片，示例与 Apache License 2.0 授权随 tests/fixtures 提供。hand-poses.png 将同仓库 Dataset 下的下列原图按行排列，每格 100 × 100 像素。行从上到下对应 5、7、8、9、1；文件名均为 IMG_编号.JPG。
+5：1123、1307、4249、4511、4851、5127、5323、5630
+7：1125、1309、4251、4513、4853、5139、5336、5642
+8：1126、1299、4241、4504、4844、5119、5316、5623
+9：1127、1311、4253、4515、4875、5151、5349、5654
+测试截图对图片做抠像、缩放和合成，运行时不加载这些测试照片。
+1：1119、4090、4360、4645、4937、5204、5487、5757
+https://github.com/ardamavi/Sign-Language-Digits-Dataset
+
+保存在素材目录中的早期录音
+knead.mp3 来自上述 bajko 捏雪录音。impact.mp3 来自 bajko 的 sfx_snowball_hit-02.wav（CC0）；friction.mp3 来自 pflanigan 的 011017 snowball.mp3（CC0）；fall.mp3 是 naturenotesuk 的 Falling Snow Recorded with a Hydrophone 的节选（CC BY 4.0，约 12–29 秒，经过裁切、滤波和电平调整）。写字版运行时只载入 writing.wav。
+https://freesound.org/people/bajko/sounds/378059/
+https://freesound.org/people/pflanigan/sounds/390246/
+https://freesound.org/people/naturenotesuk/sounds/664116/
+https://creativecommons.org/licenses/by/4.0/

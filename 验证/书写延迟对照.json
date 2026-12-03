@@ -1,0 +1,278 @@
+{
+  "说明": "本机 Chrome 离线回放，每轮独立浏览器配置。单位为毫秒，p50 为中位数，p95 为第 95 百分位。camera.inputToSubmit 起于采集时间，止于雪痕绘制命令提交。pointer.inputToSubmit 起于浏览器指针采样时间。更新间隔只统计同一笔有材料变化且相隔小于 230 毫秒的样本。",
+  "视频": "640 × 480，每秒 30 帧，固定公开照片的捏合移动回放。页面为 1280 × 720，双倍像素密度，视野放大至 180%。每轮鼠标在旁边按该轮摄像头笔尖轨迹和相同采样节奏重新书写。",
+  "优化前": {
+    "viewport": "1280x720 @2x, 180%",
+    "camera": {
+      "inputToSubmit": {
+        "p50": 50.7,
+        "p95": 72.8,
+        "samples": 112
+      },
+      "queue": {
+        "p50": 5,
+        "p95": 14.3,
+        "samples": 112
+      },
+      "physics": {
+        "p50": 0,
+        "p95": 0.1,
+        "samples": 112
+      },
+      "drawing": {
+        "p50": 0.3,
+        "p95": 0.6,
+        "samples": 112
+      },
+      "updates": {
+        "p50": 33.4,
+        "p95": 66.6,
+        "samples": 110
+      }
+    },
+    "pointer": {
+      "inputToSubmit": {
+        "p50": 11,
+        "p95": 17.5,
+        "samples": 110
+      },
+      "queue": {
+        "p50": 0.2,
+        "p95": 0.4,
+        "samples": 110
+      },
+      "physics": {
+        "p50": 0.1,
+        "p95": 0.2,
+        "samples": 110
+      },
+      "drawing": {
+        "p50": 0.7,
+        "p95": 1.2,
+        "samples": 110
+      },
+      "updates": {
+        "p50": 33.4,
+        "p95": 66.5,
+        "samples": 109
+      }
+    },
+    "cameraResult": {
+      "p50": 45.4,
+      "p95": 58.6,
+      "samples": 121
+    },
+    "inference": {
+      "p50": 25.3,
+      "p95": 29.5,
+      "samples": 121
+    },
+    "pointerPathSamples": 119
+  },
+  "优化后三轮": [
+    {
+      "viewport": "1280x720 @2x, 180%",
+      "camera": {
+        "inputToSubmit": {
+          "p50": 34.2,
+          "p95": 66.5,
+          "samples": 107
+        },
+        "queue": {
+          "p50": 0.1,
+          "p95": 0.2,
+          "samples": 107
+        },
+        "physics": {
+          "p50": 0,
+          "p95": 0.1,
+          "samples": 107
+        },
+        "drawing": {
+          "p50": 0.2,
+          "p95": 0.4,
+          "samples": 107
+        },
+        "updates": {
+          "p50": 33.6,
+          "p95": 60.3,
+          "samples": 105
+        }
+      },
+      "pointer": {
+        "inputToSubmit": {
+          "p50": 1.2,
+          "p95": 2.3,
+          "samples": 105
+        },
+        "queue": {
+          "p50": 0.1,
+          "p95": 0.4,
+          "samples": 105
+        },
+        "physics": {
+          "p50": 0.1,
+          "p95": 0.3,
+          "samples": 105
+        },
+        "drawing": {
+          "p50": 0.6,
+          "p95": 1.3,
+          "samples": 105
+        },
+        "updates": {
+          "p50": 31.5,
+          "p95": 62.8,
+          "samples": 104
+        }
+      },
+      "cameraResult": {
+        "p50": 32.1,
+        "p95": 66.1,
+        "samples": 117
+      },
+      "inference": {
+        "p50": 28.6,
+        "p95": 47.1,
+        "samples": 117
+      },
+      "pointerPathSamples": 115
+    },
+    {
+      "viewport": "1280x720 @2x, 180%",
+      "camera": {
+        "inputToSubmit": {
+          "p50": 24.1,
+          "p95": 33.2,
+          "samples": 111
+        },
+        "queue": {
+          "p50": 0.1,
+          "p95": 0.2,
+          "samples": 111
+        },
+        "physics": {
+          "p50": 0,
+          "p95": 0.1,
+          "samples": 111
+        },
+        "drawing": {
+          "p50": 0.2,
+          "p95": 0.3,
+          "samples": 111
+        },
+        "updates": {
+          "p50": 32.4,
+          "p95": 61.7,
+          "samples": 109
+        }
+      },
+      "pointer": {
+        "inputToSubmit": {
+          "p50": 1.3,
+          "p95": 2.3,
+          "samples": 110
+        },
+        "queue": {
+          "p50": 0.2,
+          "p95": 0.3,
+          "samples": 110
+        },
+        "physics": {
+          "p50": 0.1,
+          "p95": 0.2,
+          "samples": 110
+        },
+        "drawing": {
+          "p50": 0.7,
+          "p95": 1.1,
+          "samples": 110
+        },
+        "updates": {
+          "p50": 31.3,
+          "p95": 59.7,
+          "samples": 109
+        }
+      },
+      "cameraResult": {
+        "p50": 23.6,
+        "p95": 32.8,
+        "samples": 120
+      },
+      "inference": {
+        "p50": 22.5,
+        "p95": 29.7,
+        "samples": 120
+      },
+      "pointerPathSamples": 119
+    },
+    {
+      "viewport": "1280x720 @2x, 180%",
+      "camera": {
+        "inputToSubmit": {
+          "p50": 26.4,
+          "p95": 38.5,
+          "samples": 113
+        },
+        "queue": {
+          "p50": 0.1,
+          "p95": 0.2,
+          "samples": 113
+        },
+        "physics": {
+          "p50": 0,
+          "p95": 0.1,
+          "samples": 113
+        },
+        "drawing": {
+          "p50": 0.2,
+          "p95": 0.4,
+          "samples": 113
+        },
+        "updates": {
+          "p50": 32.5,
+          "p95": 61.2,
+          "samples": 111
+        }
+      },
+      "pointer": {
+        "inputToSubmit": {
+          "p50": 1.2,
+          "p95": 2,
+          "samples": 111
+        },
+        "queue": {
+          "p50": 0.1,
+          "p95": 0.3,
+          "samples": 111
+        },
+        "physics": {
+          "p50": 0.1,
+          "p95": 0.2,
+          "samples": 111
+        },
+        "drawing": {
+          "p50": 0.6,
+          "p95": 1.1,
+          "samples": 111
+        },
+        "updates": {
+          "p50": 31.5,
+          "p95": 62.5,
+          "samples": 110
+        }
+      },
+      "cameraResult": {
+        "p50": 25.5,
+        "p95": 36.7,
+        "samples": 121
+      },
+      "inference": {
+        "p50": 24.1,
+        "p95": 32.4,
+        "samples": 121
+      },
+      "pointerPathSamples": 119
+    }
+  ]
+}

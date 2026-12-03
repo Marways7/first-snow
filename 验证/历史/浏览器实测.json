@@ -1,0 +1,83 @@
+{
+  "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A6) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "relief": {
+    "lo": -1.8377740383148193,
+    "hi": 1.6582541465759277,
+    "massError": 5.493348831375755e-12,
+    "scheduledSounds": 91
+  },
+  "sound": [
+    {
+      "type": "scrape",
+      "left": 0.034752840569772264,
+      "right": 0.006912770055717123,
+      "tail": 0
+    },
+    {
+      "type": "press",
+      "left": 0.00949948384689888,
+      "right": 0.035058358740160965,
+      "tail": 0
+    },
+    {
+      "type": "knead",
+      "left": 0.03444433251355992,
+      "right": 0.00713779102962036,
+      "tail": 0
+    },
+    {
+      "type": "land",
+      "left": 0.002085641389046,
+      "right": 0.009379532932361353,
+      "tail": 0
+    }
+  ],
+  "vision": {
+    "maxHands": 2,
+    "busyFrames": 1265,
+    "landmarks": [
+      21,
+      21
+    ],
+    "frames": 1320,
+    "fps": 59.941739719238754,
+    "frameP95": 16.900000000001455,
+    "inferenceP50": 37.09999999962747,
+    "inferenceP95": 72.5,
+    "contactFrames": 683,
+    "processedFrames": 308,
+    "captureToResultP95": 100.99999999888314,
+    "physicsP95": 2.899999998509884,
+    "drawSubmitP95": 0.900000000372529,
+    "delegate": "GPU",
+    "metrics": {
+      "frames": 2091,
+      "physicsMs": 0.09999999962747097,
+      "drawSubmitMs": 0.30000000074505806,
+      "frameMs": 16.900000000001455,
+      "readMs": 0.30000000074505806,
+      "inferenceMs": 45.30000000074506,
+      "frameToResultMs": 69.9999999988795,
+      "audioOutputEstimateMs": 43.99999999999778
+    },
+    "cameraActive": true,
+    "imageSize": [
+      1280,
+      720
+    ],
+    "changedCells": 14833,
+    "soundsDuringReplay": 1249
+  },
+  "flatPixels": 1301,
+  "gestureClip": {
+    "sourceFrames": 119,
+    "checked": 40,
+    "detected": 32,
+    "curlMin": 0.02583610730739072,
+    "curlMax": 0.34311674938674985
+  },
+  "permissionDeniedFallback": true,
+  "errors": [],
+  "external": [],
+  "out": "D:/Project/snow/验证"
+}
