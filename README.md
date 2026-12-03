@@ -169,4 +169,4 @@ npm run build:offline  # 重新生成 离线版/初雪.html
 - 测试与演示录屏用的手部照片来自 Sign Language Digits Dataset（Apache-2.0）
 - `assets/sound/` 里另有四个早期录音，运行时和离线版都不加载；其中 `fall.mp3` 为 CC BY 4.0，署名与链接见 [assets/来源.txt](assets/来源.txt)
 
-本项目以 **GPL-3.0** 发布，详见 [LICENSE](LICENSE)。自己使用不受限制；修改后重新分发时，需要同样以 GPL-3.0 公开源码。
+本项目以 **AGPL-3.0** 发布，详见 [LICENSE](LICENSE)。自己使用不受限制；修改后重新分发，或把修改后的版本做成网络服务让别人使用时，都需要同样以 AGPL-3.0 公开源码。

@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "初雪 · 用指尖在雪地上写字。浏览器里的互动雪地，手势识别与雪面模拟全部在本机运行，可离线使用。",
-  "license": "GPL-3.0",
+  "license": "AGPL-3.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Marways7/first-snow.git"
